@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YAA RA DUWE PAKETAN 🤭</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Impact:wght@400;700&family=Press+Start+2P&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+     
+      background: linear-gradient(135deg, #4c1d95, #000000, #9f1239);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {color: #ffffff;
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+      
+      animation: glitch 2s infinite alternate;
+    }
+
+    @keyframes glitch {
+      0% { transform: translate(0); }
+      20% { transform: translate(-4px, 4px); }
+      40% { transform: translate(4px, -4px); }
+      60% { transform: translate(-3px, 3px); }
+      100% { transform: translate(0); }
+    }
+
+    .meme-frame {
+      position: relative;
+      border: 14px solid #fbbf24;
+      border-radius: 32px;
+      background: #0f0f0f;
+      box-shadow: 0 0 50px rgba(139, 92, 246, 0.7), inset 0 0 25px rgba(0,0,0,0.9);
+      overflow: hidden;
+      margin: 0 auto 35px;
+    }
+
+    .meme-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .meme-frame:hover .meme-img {
+      transform: scale(1.06) rotate(1deg);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      
+      padding: 90px 25px 40px;
+     
+      font-size: clamp(2.8rem, 9vw, 4rem);
+      line-height: 1.1;
+      letter-spacing: 6px;
+      text-shadow: 7px 7px 0 #000, -7px -7px 0 #000;
+      -webkit-text-stroke: 3px black;
+      color: #fff;
+    }
+
+    .scanline {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(transparent 0%, transparent 50%, rgba(255,255,255,0.07) 50%, rgba(255,255,255,0.07) 100%);
+      background-size: 100% 8px;
+      pointer-events: none;
+      animation: scan 6s linear infinite;
+    }
+
+    @keyframes scan {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+
+    .btn {
+      background: rgba(255,255,255,0.18);
+      border: 3px solid #fbbf24;
+      color: white;
+      padding: 14px 35px;
+      border-radius: 60px;
+      margin: 12px 8px;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-size: 1.1rem;
+    }
+
+    .btn:hover {
+      background: #fbbf24;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    .info {
+      margin-top: 50px;
+      font-size: 0.95rem;
+      opacity: 0.75;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>YAA RA DUWE PAKETAN 🤭</h1>
+
+    <div class="meme-frame">
+      <img 
+  class="meme-img" 
+  src="img/rorrr.jpg" 
+  alt="Yaa ra duwe paketan meme" 
+  onerror="this.src='https://via.placeholder.com/520x800/000/fff?text=Foto+Gagal+Load+-+Cek+Koneksi'; this.alt='Gambar gak muncul - coba refresh atau ganti link';"
+/>
+      
+      <div class="caption"></div>
+      
+    </div>
+
+    
+    <button class="btn" onclick="shareWA()">SHARE KE WA</button>
+
+    <div class="info">
+      YAA GOLEK WIFI YAA 🤭
+    </div>
+  </div>
+
+  <script>
+    function copyLink() {
+      const url = window.location.href;
+      navigator.clipboard.writeText(url + "\nYAA RA DUWE PAKETAN 🤭");
+      alert("Link sudah dicopy! Kirim ke temenmu 🔥");
+    }
+
+    function shareWA() {
+      const text = encodeURIComponent("YAA RA DUWE PAKETAN 🤭\nLihat meme ini bro: " + window.location.href);
+      window.open("https://wa.me/?text=" + text, "_blank");
+    }
+  </script>
+
+</body>
+</html>
